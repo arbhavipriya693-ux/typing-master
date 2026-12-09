@@ -1,0 +1,6 @@
+{
+  "name": "Typing Master",
+  "description": "Learn correct touch typing finger placement, practice structured lessons, take typing tests, and track your progress.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
